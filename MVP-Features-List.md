@@ -12,6 +12,9 @@
   * Events within specified distance from user's desired target location will be displayed for the user to interact with
 # Reviews/Comments
   * Users can:
+    * Create a review for an event
+    * Edit a review for an event
+    * Delete a review for an event
     * Rate different aspects of the event to calculate an overall score for the event
     * (Music, Food, Vibe, Hype-level)
 # Map
