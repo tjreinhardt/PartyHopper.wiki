@@ -10,7 +10,7 @@
   * Users can create an event at any location on the map, and it will populate the map.
   * Other users may sign up to attend an event, check-in to an event, and rate/review an event.
   * Events within specified distance from user's desired target location will be displayed for the user to interact with
-# Reviews
+# Reviews/Comments
   * Users can:
     * Rate different aspects of the event to calculate an overall score for the event
     * (Music, Food, Vibe, Hype-level)
@@ -20,3 +20,9 @@
   * Users will be able to adjust different search factors, such as sorting by the best music, best food, closest travel distance, etc.
   * (Bonus) If user is within certain distance of RSVP'd event, or arrives at location with current location finder, it will auto check-in at that event
   * (Bonus) Users will be able to get turn-by-turn directions to their desired event
+# Likes
+  * Users can like events, and like comments
+# (Bonus) Follows
+  * Users can follow or unfollow other users
+# (Bonus) Direct Messaging
+  * Users can send direct messages to other users 
