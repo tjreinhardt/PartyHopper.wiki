@@ -1,2 +1,3 @@
 DB Schema
-![CAPSTONE_DB_SCHEMA](https://user-images.githubusercontent.com/95321368/187300256-ffdc7514-775c-409e-b3bb-d4f68a761173.png)
+
+![capstone_DB_Schema_v2](https://user-images.githubusercontent.com/95321368/187307633-e0061c79-4d77-4291-8b67-946e4a5a6a88.png)
