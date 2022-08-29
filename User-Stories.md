@@ -61,6 +61,10 @@
     * While on the ```/map```, ```/events/:id```, or ```/events``` pages:
       * I can select an RSVP option and save an event to my profile.
         * So that I can easily keep track of events I want to attend, plan to attend, or have attended
+  * As a logged in user, I want to be able to change my RSVP status on an event
+    * While on the ```/map```, ```/events/:id```, or ```/events``` pages:
+      * I can select the RSVP option and change my RSVP status for an event
+        * So I can easily change my RSVP status to fit my needs
   * As a logged in user, I want to be able to remove my RSVP status on an event
     * While on the ```/map```, ```/events/:id```, or ```/events``` pages:
       * I can select the RSVP option and remove my RSVP from an event
