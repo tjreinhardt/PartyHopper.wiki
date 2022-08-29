@@ -73,13 +73,13 @@
 # Map
 
 ## Map
-  * As a logged-in user, I want to be able to view events on a map near me, or near a location of my choosing
+  * As a logged-in user, I want to be able to find and view events on a map, either near me or near a location of my choosing
     * On the ```/map``` page, I may use different filters or search queries to search for events
       * So that I may easily narrow my search to find events with my preferences
   * As a logged-in user, I want to be able to check-in to an event or RSVP to attend an event with an easy to find button
     * On the ```/map```, ```/events``` and ```/events/:id``` pages:
       * I want to be able to use a dropdown menu and change my attendance status of an event
-        * So that I may review an event I am attending
+        * So that I may change my mind about an event I am attending
 
 # Reviews
 
