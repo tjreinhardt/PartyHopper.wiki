@@ -20,8 +20,8 @@
   * Users will be able to adjust different search factors, such as sorting by the best music, best food, closest travel distance, etc.
   * (Bonus) If user is within certain distance of RSVP'd event, or arrives at location with current location finder, it will auto check-in at that event
   * (Bonus) Users will be able to get turn-by-turn directions to their desired event
-# Likes
-  * Users can like events, and like comments
+# RSVP
+  * Users can adjust their RSVP status for any event
 # (Bonus) Follows
   * Users can follow or unfollow other users
 # (Bonus) Direct Messaging
