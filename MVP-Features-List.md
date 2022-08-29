@@ -18,3 +18,5 @@
   * Users can interactively search and browse events, and adjust attendance status/check-in from the map
   * Users will be prompted to use a current location, or search an area/location for their desired events
   * Users will be able to adjust different search factors, such as sorting by the best music, best food, closest travel distance, etc.
+  * (Bonus) If user is within certain distance of RSVP'd event, or arrives at location with current location finder, it will auto check-in at that event
+  * (Bonus) Users will be able to get turn-by-turn directions to their desired event
