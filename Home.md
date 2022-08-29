@@ -1,1 +1,1 @@
-Welcome to the PathFinder wiki!
+Welcome to the PartyHopper wiki!
