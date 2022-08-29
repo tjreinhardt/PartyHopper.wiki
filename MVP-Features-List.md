@@ -21,7 +21,7 @@
   * (Bonus) If user is within certain distance of RSVP'd event, or arrives at location with current location finder, it will auto check-in at that event
   * (Bonus) Users will be able to get turn-by-turn directions to their desired event
 # RSVP
-  * Users can adjust their RSVP status for any event
+  * Users can RSVP to an event, edit their RSVP status, or remove their RSVP
 # (Bonus) Follows
   * Users can follow or unfollow other users
 # (Bonus) Direct Messaging
