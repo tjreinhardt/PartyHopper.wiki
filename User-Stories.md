@@ -29,14 +29,14 @@
 
 ## Create Events
   * As a logged in user, I want to be able to create an event
-    * While on the ```/new-event``` page:
+    * While on the ```/events/new``` page:
       * I can fill out a form with event details and submit it
         * So that I can share my event with other users
 
 ## View Events
   * As a logged in user, I want to be able to view events created by other users
     * While on the ```/events``` page:
-      * I can view the most popular events near me or in a selected area
+      * I can view all events created by other users
         * So that I may attend and review events
   * As a logged in user, I want to be able to view my event details or information
     * When on the ```/events/:id``` page:
@@ -53,33 +53,6 @@
     * While on the ```/events/:id``` page:
       * I want to be able to delete or cancel an event
         * To keep other users easily updated on whether an event has a cancellation
-
-# RSVP
-
-## RSVP
-  * As a logged in user, I want to be able to "RSVP" to any event that I want to
-    * While on the ```/map```, ```/events/:id```, or ```/events``` pages:
-      * I can select an RSVP option and save an event to my profile.
-        * So that I can easily keep track of events I want to attend, plan to attend, or have attended
-  * As a logged in user, I want to be able to change my RSVP status on an event
-    * While on the ```/map```, ```/events/:id```, or ```/events``` pages:
-      * I can select the RSVP option and change my RSVP status for an event
-        * So I can easily change my RSVP status to fit my needs
-  * As a logged in user, I want to be able to remove my RSVP status on an event
-    * While on the ```/map```, ```/events/:id```, or ```/events``` pages:
-      * I can select the RSVP option and remove my RSVP from an event
-        * So I can easily change my mind about attending that event
-
-# Map
-
-## Map
-  * As a logged-in user, I want to be able to find and view events on a map, either near me or near a location of my choosing
-    * On the ```/map``` page, I may use different filters or search queries to search for events
-      * So that I may easily narrow my search to find events with my preferences
-  * As a logged-in user, I want to be able to check-in to an event or RSVP to attend an event with an easy to find button
-    * On the ```/map```, ```/events``` and ```/events/:id``` pages:
-      * I want to be able to use a dropdown menu and change my attendance status of an event
-        * So that I may change my mind about an event I am attending
 
 # Reviews
 
@@ -106,6 +79,34 @@
     * On the ```/events/:id``` page:
       * I may click a button to delete my review for an event
         * So that I may remove a review if I choose to
+
+# RSVP (Phase 2)
+
+## RSVP
+  * As a logged in user, I want to be able to "RSVP" to any event that I want to
+    * While on the ```/map```, ```/events/:id```, or ```/events``` pages:
+      * I can select an RSVP option and save an event to my profile.
+        * So that I can easily keep track of events I want to attend, plan to attend, or have attended
+  * As a logged in user, I want to be able to change my RSVP status on an event
+    * While on the ```/map```, ```/events/:id```, or ```/events``` pages:
+      * I can select the RSVP option and change my RSVP status for an event
+        * So I can easily change my RSVP status to fit my needs
+  * As a logged in user, I want to be able to remove my RSVP status on an event
+    * While on the ```/map```, ```/events/:id```, or ```/events``` pages:
+      * I can select the RSVP option and remove my RSVP from an event
+        * So I can easily change my mind about attending that event
+
+# Map (Phase 2)
+
+## Map
+  * As a logged-in user, I want to be able to find and view events on a map, either near me or near a location of my choosing
+    * On the ```/map``` page, I may use different filters or search queries to search for events
+      * So that I may easily narrow my search to find events with my preferences
+  * As a logged-in user, I want to be able to check-in to an event or RSVP to attend an event with an easy to find button
+    * On the ```/map```, ```/events``` and ```/events/:id``` pages:
+      * I want to be able to use a dropdown menu and change my attendance status of an event
+        * So that I may change my mind about an event I am attending
+
 
 
       
